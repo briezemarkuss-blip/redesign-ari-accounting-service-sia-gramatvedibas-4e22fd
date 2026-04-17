@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARI Accounting Service - Grāmatvedības pakalpojumi Rīgā</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/ScrollTrigger.min.js"></script>
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f9f9f9;
+            color: #333333;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4A90E2',
+                        secondary: '#333333',
+                        white: '#FFFFFF',
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md py-4">
+        <div class="container mx-auto px-4 flex items-center justify-between">
+            <a href="/" class="flex items-center">
+                <img src="https://www.wowo.lv/i/logo_text.png" alt="ARI Accounting Service Logo" class="h-8 w-auto">
+            </a>
+            <nav>
+                <ul class="flex space-x-6">
+                    <li><a href="#pakalpojumi" class="hover:text-primary">Pakalpojumi</a></li>
+                    <li><a href="#par-mums" class="hover:text-primary">Par Mums</a></li>
+                    <li><a href="#komanda" class="hover:text-primary">Komanda</a></li>
+                    <li><a href="#kontakti" class="hover:text-primary">Kontakti</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl font-bold mb-6">Uzticami Grāmatvedības Pakalpojumi Rīgā</h1>
+            <p class="text-lg mb-8">ARI Accounting Service piedāvā profesionālus grāmatvedības pakalpojumus uzņēmumiem un privātpersonām. Mēs rūpējamies par jūsu finansēm, lai jūs varētu koncentrēties uz savu biznesu.</p>
+            <a href="#kontakti" class="inline-block bg-primary text-white py-3 px-8 rounded-md hover:bg-blue-600 transition duration-300">Sazināties Ar Mums</a>
+        </div>
+    </section>
+
+    <!-- Pakalpojumi Section -->
+    <section id="pakalpojumi" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Mūsu Pakalpojumi</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <h3 class="text-xl font-semibold mb-4">Grāmatvedības Uzskaite</h3>
+                    <p>Pilna cikla grāmatvedības uzskaite, atbilstoši Latvijas likumdošanai.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <h3 class="text-xl font-semibold mb-4">Nodokļu Konsultācijas</h3>
+                    <p>Konsultācijas par nodokļu jautājumiem un optimizāciju.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <h3 class="text-xl font-semibold mb-4">Finanšu Pārskati</h3>
+                    <p>Sagatavošana un iesniegšana finanšu pārskatiem.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <h3 class="text-xl font-semibold mb-4">Algas Aprēķins</h3>
+                    <p>Darbinieku algu aprēķins un nodokļu nomaksa.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <h3 class="text-xl font-semibold mb-4">Uzņēmumu Reģistrācija</h3>
+                    <p>Palīdzība uzņēmumu reģistrācijā un likvidācijā.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <h3 class="text-xl font-semibold mb-4">Citu Dokumentu Sagatavošana</h3>
+                    <p>Palīdzība ar dažādu grāmatvedības un finanšu dokumentu sagatavošanu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Par Mums Section -->
+    <section id="par-mums" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Par Mums</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <img src="https://www.wowo.lv/i/wowo_logoNEW.png" alt="ARI Accounting Service" class="rounded-lg shadow-md">
+                </div>
+                <div>
+                    <p class="mb-4">ARI Accounting Service ir uzticams partneris jūsu grāmatvedības vajadzībām. Mēs esam pieredzējuši profesionāļi, kas nodrošina augstas kvalitātes pakalpojumus un individuālu pieeju katram klientam.</p>
+                    <p>Mūsu mērķis ir atvieglot jūsu biznesa vadību, nodrošinot precīzu un savlaicīgu grāmatvedības uzskaiti, lai jūs varētu koncentrēties uz savu uzņēmējdarbību.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Komanda Section -->
+    <section id="komanda" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Mūsu Komanda</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <img src="https://www.wowo.lv/i/irina.jpg" alt="Irina" class="rounded-full w-48 h-48 object-cover mx-auto mb-4">
+                    <h3 class="text-xl font-semibold">Irina</h3>
+                    <p class="text-gray-600">Grāmatvedības eksperts</p>
+                </div>
+                <div class="text-center">
+                    <img src="https://www.wowo.lv/i/Aleksandra.jpg" alt="Aleksandra" class="rounded-full w-48 h-48 object-cover mx-auto mb-4">
+                    <h3 class="text-xl font-semibold">Aleksandra</h3>
+                    <p class="text-gray-600">Finanšu analītiķis</p>
+                </div>
+                <div class="text-center">
+                    <img src="https://www.wowo.lv/i/valerija.jpg" alt="Valērija" class="rounded-full w-48 h-48 object-cover mx-auto mb-4">
+                    <h3 class="text-xl font-semibold">Valērija</h3>
+                    <p class="text-gray-600">Grāmatvedis</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontakti Section -->
+    <section id="kontakti" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Sazināties ar Mums</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <p class="mb-4">Ja jums ir jautājumi vai vēlaties saņemt konsultāciju, lūdzu, sazinieties ar mums:</p>
+                    <ul class="list-disc pl-5">
+                        <li>Adrese: Rīga, Latvija</li>
+                        <li>Tālrunis: +371 12345678</li>
+                        <li>E-pasts: info@ari-accounting.lv</li>
+                    </ul>
+                </div>
+                <div>
+                    <form class="max-w-md">
+                        <div class="mb-4">
+                            <label for="name" class="block text-gray-700 text-sm font-bold mb-2">Vārds:</label>
+                            <input type="text" id="name" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="block text-gray-700 text-sm font-bold mb-2">E-pasts:</label>
+                            <input type="email" id="email" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline">
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-gray-700 text-sm font-bold mb-2">Ziņa:</label>
+                            <textarea id="message" rows="4" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"></textarea>
+                        </div>
+                        <button type="submit" class="bg-primary text-white py-3 px-8 rounded-md hover:bg-blue-600 transition duration-300">Sūtīt Ziņu</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-white py-12">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-8">
+            <div>
+                <img src="https://www.wowo.lv/i/logo_text.png" alt="ARI Accounting Service Logo" class="h-8 w-auto mb-4">
+                <p>ARI Accounting Service - Jūsu uzticamais grāmatvedības partneris Rīgā.</p>
+            </div>
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Pakalpojumi</h4>
+                <ul class="list-none">
+                    <li><a href="#" class="hover:text-primary">Grāmatvedības Uzskaite</a></li>
+                    <li><a href="#" class="hover:text-primary">Nodokļu Konsultācijas</a></li>
+                    <li><a href="#" class="hover:text-primary">Finanšu Pārskati</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Kontakti</h4>
+                <ul class="list-none">
+                    <li>Adrese: Rīga, Latvija</li>
+                    <li>Tālrunis: +371 12345678</li>
+                    <li>E-pasts: info@ari-accounting.lv</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Seko Mums</h4>
+                <ul class="flex space-x-4">
+                    <li><a href="#" class="hover:text-primary">Facebook</a></li>
+                    <li><a href="#" class="hover:text-primary">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container mx-auto px-4 mt-8 text-center">
+            <p>&copy; 2024 ARI Accounting Service. Visas tiesības aizsargātas.</p>
+        </div>
+    </footer>
+
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+        gsap.from(".shadow-md", {
+            opacity: 0,
+            y: -50,
+            duration: 1,
+        })
+
+        gsap.from(".text-4xl", {
+            opacity: 0,
+            y: 50,
+            duration: 1,
+            delay: 0.5
+        })
+
+        gsap.from(".text-lg", {
+            opacity: 0,
+            y: 50,
+            duration: 1,
+            delay: 0.75
+        })
+
+        gsap.from(".inline-block", {
+            opacity: 0,
+            y: 50,
+            duration: 1,
+            delay: 1
+        })
+
+    </script>
+</body>
+</html>
